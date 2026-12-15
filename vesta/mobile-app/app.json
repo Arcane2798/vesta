@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "VESTA",
+    "slug": "vesta",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "vesta",
+    "backgroundColor": "#ffffff",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.arcane2798.vesta"
+    },
+    "android": {
+      "package": "com.arcane2798.vesta",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#F8C61E",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 160,
+          "resizeMode": "contain",
+          "backgroundColor": "#F8C61E"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#F8C61E"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "VESTA uses your photos only to set your profile picture.",
+          "cameraPermission": false
+        }
+      ],
+      "expo-local-authentication"
+    ],
+    "owner": "arcane2798",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "a055b27f-a33b-4321-9404-ba9d00bb077a"
+      }
+    }
+  }
+}
